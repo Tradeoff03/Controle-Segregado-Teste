@@ -2,7 +2,7 @@ import {initializeApp} from 'https://www.gstatic.com/firebasejs/12.11.0/firebase
 import {getAuth,signInWithEmailAndPassword,signOut,onAuthStateChanged,setPersistence,browserSessionPersistence} from 'https://www.gstatic.com/firebasejs/12.11.0/firebase-auth.js';
 import {getFunctions,httpsCallable} from 'https://www.gstatic.com/firebasejs/12.11.0/firebase-functions.js';
 import {getFirestore,collection,doc,getDoc,setDoc,updateDoc,addDoc,deleteDoc,writeBatch,runTransaction,onSnapshot,query,orderBy,limit,serverTimestamp} from 'https://www.gstatic.com/firebasejs/12.11.0/firebase-firestore.js';
-const firebaseConfig={apiKey:'AIzaSyBt6ure32ItPO4rpPeqA3YaoSrtNOLMA0w',authDomain:'gruposc-wms.firebaseapp.com',projectId:'gruposc-wms',storageBucket:'gruposc-wms.firebasestorage.app',messagingSenderId:'529125810745',appId:'1:529125810745:web:8c806c6cb8e9bc8f0f23e8'};
+const firebaseConfig={apiKey:'AIzaSyApBodVoPDzoADLp8wg0qabvTFK0ZCyXZM',authDomain:'gruposc-wms-homologacao.firebaseapp.com',projectId:'gruposc-wms-homologacao',storageBucket:'gruposc-wms-homologacao.firebasestorage.app',messagingSenderId:'1013390872883',appId:'1:1013390872883:web:fb36f3a21b893746ddee46'};
 const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app),functions=getFunctions(app,'us-central1');
 const $=id=>document.getElementById(id);
 let me=null,profile=null,profileUnsub=null,stock=[],scans=[],audits=[],inventories=[],users=[],unsubs=[],importRows=[];
